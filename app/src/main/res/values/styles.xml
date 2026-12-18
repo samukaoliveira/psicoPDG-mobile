@@ -1,0 +1,9 @@
+<resources>
+    <style name="Clinic" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#146759</item>
+        <item name="android:windowBackground">#F5F8F6</item>
+        <item name="android:statusBarColor">#146759</item>
+        <item name="android:navigationBarColor">#146759</item>
+    </style>
+</resources>
