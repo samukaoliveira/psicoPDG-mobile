@@ -1,0 +1,13 @@
+.env
+.env.*
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+local.properties
+.gradle/
+build/
+*.jks
+*.keystore
+*.apk
